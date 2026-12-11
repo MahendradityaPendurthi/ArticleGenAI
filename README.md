@@ -1,4 +1,5 @@
-# 📰 ArticleGen — With Swecha Login
+# 📰 ArticleGen
+With Swecha Login
 
 This is a Streamlit version of ArticleGen with Swecha Corpus API login (POST /api/v1/auth/login) and Gemini text generation.
 
